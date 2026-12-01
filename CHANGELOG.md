@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.10](https://github.com/sentenz/template-ansible/compare/1.0.9...1.0.10) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update postgres docker tag to v19 ([#116](https://github.com/sentenz/template-ansible/issues/116)) ([1944874](https://github.com/sentenz/template-ansible/commit/194487449c0fe5e4344f66e9cd46cb6e85c022b7))
+
 ## [1.0.9](https://github.com/sentenz/template-ansible/compare/1.0.8...1.0.9) (2026-12-01)
 
 ### Bug Fixes
