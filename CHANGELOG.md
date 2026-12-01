@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.9](https://github.com/sentenz/template-ansible/compare/1.0.8...1.0.9) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update inventory container images ([#112](https://github.com/sentenz/template-ansible/issues/112)) ([2d19269](https://github.com/sentenz/template-ansible/commit/2d19269a04bc2b97cbf9c2aa9ef3be0d6ecfebb9))
+
 ## [1.0.8](https://github.com/sentenz/template-ansible/compare/1.0.7...1.0.8) (2026-12-01)
 
 ### Bug Fixes
