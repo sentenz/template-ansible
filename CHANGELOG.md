@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.8](https://github.com/sentenz/template-ansible/compare/1.0.7...1.0.8) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update dependency community.docker to v5.4.1 ([#118](https://github.com/sentenz/template-ansible/issues/118)) ([9fba40f](https://github.com/sentenz/template-ansible/commit/9fba40f40f28b177dc409a1321e950ed8b2b777b))
+
 ## [1.0.7](https://github.com/sentenz/template-ansible/compare/1.0.6...1.0.7) (2026-11-08)
 
 ### Bug Fixes
