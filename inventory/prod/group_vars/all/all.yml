@@ -3,7 +3,7 @@
 # Component Analysis (Dependency-Track)
 dependency_track_apiserver_image: dependencytrack/apiserver:5.2.3@sha256:d676e488cd25b4d4fc20c0354521ae0a647778da2c8bb81482b8959c32474535
 dependency_track_frontend_image: dependencytrack/frontend:5.2.3@sha256:14520c3742eecb1cb20d76824468264db56c40ead217445ac57a558c68b2d2a3
-dependency_track_database_image: postgres:alpine@sha256:5ff02674c0b20dbb699e58729e56619dec69c9f3f691f303b629c0326f552c89
+dependency_track_database_image: postgres:alpine@sha256:6b82e2d3451fb17269ec8993e3aaad8e02f8d729c8c207a0a3cb83a3e938b6b8
 
 # Observability (Grafana/Prometheus)
 grafana_image: grafana/grafana:13.4.0@sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2
@@ -15,4 +15,4 @@ prometheus_alertmanager_image: prom/alertmanager:v0.35.1@sha256:4e3d029e69c7f61d
 prometheus_node_exporter_image: prom/node-exporter:v1.13.1@sha256:7296504d4ada44b7d7ab4431e27e9f9900d8488f8d55842f4b12ae2704e16dfe
 
 # Reverse Proxy (Traefik)
-traefik_image: traefik:v3.8.1@sha256:e7db1d52872c35deece0a5094549bd49ff8f63f940b88b92b9fc6a48a80c729a
+traefik_image: traefik:v3.8.3@sha256:06107e29a84b949f5c194b49407c5d09370ebc7e43d4fb1ae2b4652231cf7fb7
